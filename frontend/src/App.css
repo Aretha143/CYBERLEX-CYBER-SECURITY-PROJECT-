@@ -1,0 +1,378 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/icon?family=Material+Icons');
+
+:root {
+  --primary-blue: #1a56db;
+  --dark-blue: #1e3a8a;
+  --primary-red: #dc2626;
+  --text-dark: #1f2937;
+  --text-light: #6b7280;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f0f2f5;
+  color: var(--text-dark);
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Header */
+.site-header {
+  background: linear-gradient(135deg, var(--dark-blue), var(--primary-blue));
+  color: white;
+  padding: 20px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-icon {
+  background: var(--primary-red);
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-sub {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+.logo-title {
+  display: flex;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.logo-title .highlight {
+  color: #ff9595;
+  margin-left: 5px;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+  align-items: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+nav a:hover {
+  color: #ffd8d8;
+}
+
+.logout-btn {
+  background: none;
+  border: 2px solid white;
+  color: white;
+  padding: 8px 14px;
+  font-weight: 500;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(rgb(26 86 219 / 85%), rgb(30 58 138 / 85%)),
+    radial-gradient(circle, var(--dark-blue) 0%, var(--primary-red) 100%);
+  color: white;
+  text-align: center;
+  padding: 120px 20px;
+}
+
+.hero-content {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.hero-badge {
+  background: rgba(255, 255, 255, 0.25);
+  border-radius: 15px;
+  padding: 20px;
+  display: inline-block;
+  font-weight: 600;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  margin-bottom: 25px;
+}
+
+.hero-tags {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.hero-tags span {
+  background: rgba(255, 255, 255, 0.25);
+  padding: 6px 15px;
+  border-radius: 50px;
+  font-size: 15px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.hero-headline {
+  font-size: 46px;
+  font-weight: 800;
+  line-height: 1.2;
+  margin: 30px 0;
+}
+
+.hero p {
+  font-size: 20px;
+  max-width: 700px;
+  margin: 0 auto 30px;
+  opacity: 0.85;
+}
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  background-color: var(--primary-red);
+  color: white;
+  padding: 14px 30px;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+  border: 2px solid transparent;
+  font-size: 16px;
+  cursor: pointer;
+  align-items: center;
+  gap: 8px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: transparent;
+  border-color: white;
+  transform: translateY(-3px);
+}
+
+.btn.outline {
+  background: rgba(255, 255, 255, 0.2);
+  border: 2px solid white;
+}
+
+/* Section Titles */
+.section-title {
+  font-size: 38px;
+  text-align: center;
+  margin: 60px 0 30px;
+}
+
+.section-title .blue {
+  color: var(--primary-blue);
+}
+
+.section-title .red {
+  color: var(--primary-red);
+}
+
+/* Content Sections */
+.content-section {
+  padding: 60px 20px;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+  margin-top: 20px;
+}
+
+/* Law Cards */
+.law-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  border: 1px solid #e5e7eb;
+  transition: 0.3s;
+  text-decoration: none;
+  color: inherit;
+}
+
+.law-card:hover {
+  transform: translateY(-5px);
+}
+
+.law-header {
+  background: linear-gradient(90deg, var(--primary-blue), var(--dark-blue));
+  color: white;
+  padding: 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.law-type {
+  font-size: 13px;
+  text-transform: uppercase;
+  opacity: 0.8;
+  margin-bottom: 5px;
+}
+
+.law-title {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.law-icon {
+  background: rgba(255, 255, 255, 0.2);
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.law-body {
+  padding: 25px;
+  font-size: 15px;
+  color: var(--text-light);
+}
+
+/* News Cards */
+.news-card {
+  background: white;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+  text-decoration: none;
+  color: inherit;
+}
+
+.news-card:hover {
+  transform: translateY(-5px);
+}
+
+.news-content {
+  padding: 25px;
+}
+
+.news-source {
+  font-weight: 600;
+  color: var(--primary-blue);
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.news-content h4 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.news-content p {
+  font-size: 15px;
+  color: var(--text-light);
+  margin-bottom: 10px;
+}
+
+.news-date {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  color: #777;
+}
+
+/* About Section */
+.about {
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #1e40af, #2b6cb0);
+  color: white;
+  text-align: center;
+}
+
+.about-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.about-content h2 {
+  font-size: 36px;
+  margin-bottom: 25px;
+}
+
+.about-content p {
+  font-size: 18px;
+  line-height: 1.7;
+  opacity: 0.9;
+  margin-bottom: 20px;
+}
+
+/* Admin Panel */
+.admin-panel {
+  padding: 60px 20px;
+}
+
+.admin-panel input,
+.admin-panel textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 6px 0 15px;
+  font-family: inherit;
+  font-size: 16px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.admin-form {
+  margin-bottom: 40px;
+  max-width: 600px;
+}
+
+.admin-list div {
+  margin: 8px 0;
+  font-size: 15px;
+}
+
+/* Linkable card styling */
+.clickable-card {
+  cursor: pointer;
+}
